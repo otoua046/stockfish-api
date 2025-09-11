@@ -6,7 +6,8 @@ import os
 app = Flask(__name__)
 
 # Use the Stockfish path from where we install it
-STOCKFISH_PATH = "/usr/games/stockfish"
+#STOCKFISH_PATH = "/usr/games/stockfish"
+STOCKFISH_PATH = os.path.join(os.path.dirname(__file__), "stockfish-bin", "stockfish-bin/stockfish-ubuntu-x86-64-avx2")
 
 @app.route('/')
 def home():

@@ -1,4 +1,3 @@
 #!/bin/bash
 
-apt-get update
-apt-get install -y stockfish
+chmod +x stockfish-bin/stockfish-bin/stockfish-ubuntu-x86-64-avx2
